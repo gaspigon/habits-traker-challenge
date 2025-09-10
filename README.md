@@ -29,8 +29,8 @@ It allows users to manage daily habits, mark them as completed, and view weekly 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/habit-tracker-rn.git
-   cd habit-tracker-rn
+   git clone https://github.com/gaspigon/habits-traker-challenge.git
+
 
 2. **Install dependencies**
    ```bash
